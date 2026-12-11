@@ -1,4 +1,22 @@
 
+## 0.20.0 - 2026-12-11
+
+### Added
+- Add About page with third-party credits
+- Replace the Catalog card image with a Public Domain photo
+
+
+### Documentation
+- Publish terms of service and privacy policy, effective 2026-11-23
+- Add the feature work checkpoint pointer
+
+
+### Fixed
+- Align opentelemetry sibling crates to 0.33
+- Link to the Font Awesome and Feather license pages
+
+
+
 ## 0.19.0 - 2026-11-04
 
 ### Added
