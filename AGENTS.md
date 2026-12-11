@@ -59,6 +59,11 @@ markdown is escaped. `/support` shows the `SUPPORT_CONTACT` config value (requir
 in `config.rs`) and links to both documents. See `publish-terms-of-service` in
 `sweetrpg/platform`'s `openspec/changes`.
 
+`/about` lists third-party credits (Font Awesome Free, Feather). Add a credit there when a
+third-party asset ships; URLs and the verbatim Feather MIT notice live in `src/constants.rs`.
+Third-party card photos live in `static/img/cards/`, each with a row in its `LICENSES.md`
+(`tests/photo_registry.rs` enforces it) and a credit on `/about`.
+
 ### Shared static assets
 
 Suite-wide branding (logo variants, favicon, Broadsheet's design tokens) is served by
@@ -136,3 +141,23 @@ cargo run
 `cargo run` serves on `:8080`. Set `SHARED_URL` to a reachable `shared-web` instance
 (e.g. `https://dev.sweetrpg.com/shared`) to see the real logo/branding rendered locally instead
 of broken image references.
+
+## Platform Conventions and Decisions
+
+This repo is a submodule of `sweetrpg/platform`. Platform-wide conventions and Architecture
+Decision Records live there:
+
+- checked out inside the platform tree: `../../docs/README.md` (convention index) and
+  `../../docs/adr/README.md` (platform ADRs, `PADR-*`)
+- standalone or module-only checkout:
+  <https://github.com/sweetrpg/platform/tree/master/docs> and
+  <https://github.com/sweetrpg/platform/tree/master/docs/adr>
+
+Accepted `PADR-*` records are binding constraints. Read the ADR index before proposing a
+structural change; if a task needs to contradict an accepted record, stop and say so -
+propose a superseding ADR rather than working around it. This repo's own service-local
+decisions are `ADR-*` and belong in `docs/adr/` here.
+
+Before implementing any feature, complete the
+[feature work checkpoint](https://github.com/sweetrpg/platform/blob/master/docs/openspec.md#feature-work-checkpoint)
+and record the answers in the issue or PR.
