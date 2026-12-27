@@ -1,4 +1,11 @@
 
+## 0.20.1 - 2026-12-27
+
+### Fixed
+- Add accessible name to avatar menu button
+
+
+
 ## 0.20.0 - 2026-12-11
 
 ### Added
