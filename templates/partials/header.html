@@ -17,7 +17,7 @@
       </div>
     </div>
     <div class="avatar-menu">
-      <button type="button" class="avatar-menu-trigger">
+      <button type="button" class="avatar-menu-trigger" aria-label="{{ chrome.tr.menu_account_menu() }}">
         {% if let Some(name) = menu.current_user_name %}
         {% if let Some(gravatar_url) = menu.avatar_gravatar_url %}
         <img class="avatar-menu-avatar" src="{{ gravatar_url }}" alt="" loading="lazy" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
